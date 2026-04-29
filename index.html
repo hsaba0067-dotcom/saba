@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Saba<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi there, I'm</p>
+      <h1 class="hero-name">Saba Hailu</h1>
+      <h2 class="hero-title">3rd Year Software Engineer</h2>
+      <p class="hero-desc">I build clean, fast, and accessible web experiences that people love to use.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="avatar-ring">
+        <img src="image.png" alt="Saba Hailu" class="avatar-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="avatar" style="display:none;">SH</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a passionate 3rd year Software Engineering student with hands-on experience building web applications. I love turning complex problems into simple, beautiful, and intuitive solutions.</p>
+          <p>When I'm not coding, you'll find me exploring new technologies, contributing to projects, and sharpening my skills every day.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3rd</span>
+              <span class="stat-label">Year Student</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">99%</span>
+              <span class="stat-label">Satisfied Clients</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary" download>Download CV <i class="fas fa-download"></i></a>
+        </div>
+        <div class="about-card">
+          <div class="info-item"><i class="fas fa-user"></i><span><strong>Name:</strong> Saba Hailu</span></div>
+          <div class="info-item"><i class="fas fa-envelope"></i><span><strong>Email:</strong> hsaba0067@gmail.com</span></div>
+          <div class="info-item"><i class="fas fa-phone"></i><span><strong>Phone:</strong> 0984005737</span></div>
+          <div class="info-item"><i class="fas fa-map-marker-alt"></i><span><strong>Location:</strong> Kombolcha, Ethiopia</span></div>
+          <div class="info-item"><i class="fas fa-briefcase"></i><span><strong>Status:</strong> Open to work</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3><i class="fas fa-code"></i> Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML & CSS</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>React</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>Node.js</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Python</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>SQL / MongoDB</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-tools"></i> Tools</h3>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Docker</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Figma</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Linux</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">GraphQL</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce App</h3>
+            <p>A full-stack shopping platform with cart, payments, and admin dashboard.</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="Live demo"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer" aria-label="GitHub repo"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <div class="project-info">
+            <h3>Task Manager</h3>
+            <p>A productivity app with drag-and-drop boards, deadlines, and team collaboration.</p>
+            <div class="project-tags">
+              <span>React</span><span>Firebase</span><span>Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img" style="background: linear-gradient(135deg, #f7971e, #ffd200);">
+            <i class="fas fa-hotel"></i>
+          </div>
+          <div class="project-info">
+            <h3>Hotel Reservation System</h3>
+            <p>A full-featured hotel booking platform with room management, reservations, and admin panel.</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+            <i class="fas fa-vote-yea"></i>
+          </div>
+          <div class="project-info">
+            <h3>Voting System</h3>
+            <p>A secure online voting platform with real-time results, authentication, and audit logs.</p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>Python</span><span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>hsaba0067@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>0984005737</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Kombolcha, Ethiopia</span>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder="Subject" />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p class="form-success" id="form-success">Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed & Built by <span>Saba Hailu</span> &copy; 2026 &nbsp;|&nbsp; <a href="https://github.com/hsaba0067-dotcom" target="_blank" rel="noopener noreferrer" style="color: var(--primary);"><i class="fab fa-github"></i> hsaba0067-dotcom</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
